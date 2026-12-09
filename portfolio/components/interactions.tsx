@@ -1,7 +1,6 @@
 'use client'
-import {Menu,Moon,Sun,X} from 'lucide-react'
-import {motion,MotionConfig} from 'motion/react'
-import {useState,type ReactNode} from 'react'
+import {ArrowUp,Menu,Moon,Sun,X} from 'lucide-react'
+import {useEffect,useRef,useState,type ReactNode} from 'react'
 import {useForm} from 'react-hook-form'
 import {zodResolver} from '@hookform/resolvers/zod'
 import {messageSchema} from '@/lib/schema'
@@ -20,10 +19,52 @@ export function ThemeButton(){
 }
 export function Navigation({links,children}:{links:{href:string;name:string}[];children?:ReactNode}){
   const [open,setOpen]=useState(false)
-  return <div className="nav-controls"><Button className="mobile-toggle icon-button" variant="ghost" aria-label={open?'Close navigation':'Open navigation'} aria-expanded={open} aria-controls="nav-links" onClick={()=>setOpen(!open)}>{open?<X/>:<Menu/>}</Button><div id="nav-links" className={'nav-links '+(open?'nav-open':'')}>{links.map(l=><a key={l.href} href={l.href} onClick={()=>setOpen(false)}>{l.name}</a>)}{children}</div><ThemeButton/></div>
-}
-export function Reveal({children}:{children:ReactNode}){
-  return <MotionConfig reducedMotion="user"><motion.div initial={{y:14}} whileInView={{y:0}} transition={{duration:.4}} viewport={{once:true,amount:.15}}>{children}</motion.div></MotionConfig>
+  const [active,setActive]=useState('')
+  const toggleRef=useRef<HTMLButtonElement>(null)
+
+  useEffect(()=>{
+    const header=document.querySelector('.site-header')
+    const main=document.getElementById('main')
+    if(!header||!main)return
+    const sections=[...main.querySelectorAll<HTMLElement>(':scope > section')].reverse()
+    let frame=0
+    function update(){
+      frame=0
+      const marker=(header?.getBoundingClientRect().bottom??0)+Math.min(window.innerHeight*.26,180)
+      const atBottom=window.scrollY>0&&Math.ceil(window.scrollY+window.innerHeight)>=document.documentElement.scrollHeight
+      const current=atBottom?sections[0]:sections.find(section=>section.getBoundingClientRect().top<=marker)
+      setActive(current?.id||'')
+    }
+    function schedule(){
+      if(!frame)frame=window.requestAnimationFrame(update)
+    }
+    const observer=new ResizeObserver(schedule)
+    observer.observe(main)
+    observer.observe(header)
+    window.addEventListener('scroll',schedule,{passive:true})
+    window.addEventListener('resize',schedule)
+    schedule()
+    return ()=>{
+      observer.disconnect()
+      window.cancelAnimationFrame(frame)
+      window.removeEventListener('scroll',schedule)
+      window.removeEventListener('resize',schedule)
+    }
+  },[])
+
+  return <div className="nav-controls" onKeyDown={event=>{
+    if(event.key==='Escape'&&open){
+      setOpen(false)
+      toggleRef.current?.focus()
+    }
+  }}>
+    <Button ref={toggleRef} className="mobile-toggle icon-button" variant="ghost" aria-label={open?'Close navigation':'Open navigation'} aria-expanded={open} aria-controls="nav-links" onClick={()=>setOpen(!open)}>{open?<X/>:<Menu/>}</Button>
+    <nav id="nav-links" className={'nav-links '+(open?'nav-open':'')} aria-label="Portfolio sections">
+      {links.map(link=><a key={link.href} href={link.href} aria-current={link.href==='#'+active?'location':undefined} onClick={()=>setOpen(false)}>{link.name}</a>)}{children}
+    </nav>
+    <ThemeButton/>
+    <a className="back-to-top" href="#main" aria-label="Back to top" hidden={!active}><ArrowUp size={19}/></a>
+  </div>
 }
 type MessageFields={name:string;email:string;message:string;website?:string}
 export function ContactForm(){
