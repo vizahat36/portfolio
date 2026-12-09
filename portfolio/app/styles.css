@@ -281,3 +281,199 @@ table{width:100%;border-collapse:collapse;text-align:left;font-size:.9rem}th,td{
     transform: none;
   }
 }
+
+/* Scroll navigation and project case studies */
+.site #main {
+  scroll-margin-top: 74px;
+}
+
+.site #main:focus {
+  outline: none;
+}
+
+.site .site-header {
+  background: color-mix(in srgb, var(--bg) 91%, transparent);
+  backdrop-filter: blur(14px);
+}
+
+.site .nav-links a {
+  padding: 4px 1px;
+}
+
+.site .nav-links a[aria-current="location"] {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--accent) 68%, var(--text));
+  text-underline-offset: 7px;
+  text-decoration-thickness: 2px;
+}
+
+.site .nav-links a[aria-current="location"]::after {
+  content: none;
+}
+
+.site .back-to-top:not([hidden]) {
+  position: fixed;
+  z-index: 2;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--panel);
+  color: var(--text);
+  box-shadow: 0 6px 20px #0003;
+}
+
+.site .back-to-top:is(:hover, :focus-visible) {
+  border-color: var(--accent);
+}
+
+.site .section-heading {
+  max-width: 66ch;
+}
+
+.site .section-heading h2::after {
+  content: "";
+  display: block;
+  width: 36px;
+  height: 2px;
+  margin-top: 12px;
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--accent) 70%, var(--text));
+}
+
+.site .project-card {
+  background: linear-gradient(160deg, var(--panel), color-mix(in srgb, var(--raised) 70%, var(--panel)));
+}
+
+.site .project-graphic:not(.project-cover) {
+  background-image: radial-gradient(ellipse at 50% 45%, color-mix(in srgb, var(--graphic) 17%, transparent), transparent 69%);
+}
+
+.site .project-body .eyebrow {
+  color: color-mix(in srgb, var(--accent) 36%, var(--text));
+}
+
+.site .project-body > p:not(.eyebrow) {
+  line-height: 1.6;
+  margin-bottom: 1.15rem;
+}
+
+.site .project-action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  margin-top: 1rem;
+  padding-top: .85rem;
+  border-top: 1px solid var(--line);
+  color: var(--text);
+  font-size: .85rem;
+  font-weight: 750;
+}
+
+.site .timeline::before {
+  border-color: color-mix(in srgb, var(--accent) 27%, var(--line));
+}
+
+.site .github-loading .skeleton {
+  height: 145px;
+  margin: 0;
+}
+
+@media (max-width: 875px) {
+  .site .nav-links {
+    max-height: calc(100dvh - 72px);
+    overflow-y: auto;
+    align-items: stretch;
+    padding-block: .65rem;
+    gap: 3px 1.35rem;
+  }
+
+  .site .nav-links a {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+  }
+
+  .site .nav-links a[aria-current="location"] {
+    color: var(--text);
+  }
+}
+
+@media (max-width: 660px) {
+  .site #main {
+    scroll-margin-top: 63px;
+  }
+
+  .site .hero-grid {
+    gap: 1.65rem;
+  }
+
+  .site .nav-links {
+    max-height: calc(100dvh - 62px);
+  }
+
+  .site .site-footer {
+    padding-bottom: 4.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes reading-progress {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+  }
+
+  @keyframes project-appear {
+    from {
+      opacity: .72;
+      translate: 0 14px;
+    }
+    to {
+      opacity: 1;
+      translate: 0 0;
+    }
+  }
+
+  @supports (animation-timeline: scroll(root block)) {
+    .site .site-header::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 -1px;
+      height: 2px;
+      background: var(--accent);
+      pointer-events: none;
+      transform-origin: left;
+      animation: reading-progress linear both;
+      animation-timeline: scroll(root block);
+    }
+  }
+
+  @supports (animation-timeline: view()) {
+    .site .project-card,
+    .site .timeline-entry {
+      animation: project-appear linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 74%;
+    }
+
+    .site .project-card:focus-visible,
+    .site .timeline-entry:focus-within {
+      animation: none;
+    }
+  }
+
+  .site .project-action svg {
+    flex: none;
+    transition: transform 180ms ease;
+  }
+
+  .site .project-card:is(:hover, :focus-visible) .project-action svg {
+    transform: translate(2px, -2px);
+  }
+}
