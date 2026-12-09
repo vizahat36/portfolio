@@ -293,6 +293,14 @@ table{width:100%;border-collapse:collapse;text-align:left;font-size:.9rem}th,td{
 
 .site .site-header {
   background: color-mix(in srgb, var(--bg) 91%, transparent);
+}
+
+.site .site-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
   backdrop-filter: blur(14px);
 }
 
