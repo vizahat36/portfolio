@@ -1,0 +1,22 @@
+# Using the dashboard
+
+Sign in at `/admin/login`. The top bar links to the live portfolio and signs you out. Overview shows actual content and inbox totals. Use **Preview drafts** to review the saved portfolio privately. To preview an individual project or article, save the draft and reopen its editor. The preview displays saved drafts, so use the individual publication controls when deciding what goes live.
+
+## Publish and organize
+
+- **Profile** edits the name, headline, biography, goals, photo, availability, and contact details. Use **Social links** for GitHub, LinkedIn, and other profiles. Set a phone number only if you want to retain it in the CMS. Toggle its public visibility separately.
+- **Projects**, **Experience**, **Education**, **Achievements**, **Open source**, and **Articles** use the same edit, draft, publish, unpublish, and delete operations. Enter a unique lowercase slug such as `payment-audit` for a project or article. An article's description is its Markdown body. Fenced code blocks and GitHub-flavored tables are supported. Upload cover art and screenshots in **Media library** first, then select them while editing the entry.
+- **Skill categories** and **Article categories** should be created first. Publish a category before publishing items assigned to it. You can move a skill by selecting a different category. Use the numeric display order on categories, skills, and other ordered content. Lower positions appear first. Components can group featured projects or contributions before other entries.
+- **Navigation & sections** controls section titles, descriptions, navigation labels, and order. Clear a navigation label to hide the link while keeping its section. Unpublish a section to hide its content. For articles, publish the section and turn on the blog option in **Appearance & settings**.
+- **Appearance & settings** controls accent, default theme, logo, favicon, background, footer, copyright, GitHub, contact form, résumé and maintenance mode. **SEO** controls page and social metadata and indexing. Check the published appearance in a private window if your browser has previously selected a different theme.
+- **GitHub** refreshes repository metadata and imports selected public repositories as drafts. Re-import does not overwrite existing descriptions. **Open source** can import a pull request after verifying that the configured GitHub account authored it.
+- **Résumés** uploads PDF versions privately. Preview a version before activating it. Every public résumé link follows the active version. Restore an earlier version with **Activate**. For permanent removal, delete an inactive résumé version and then its unreferenced PDF from **Media library**.
+- **Media library** accepts JPEG, PNG, WebP and PDF files up to 4 MB. Edit alternative text, preview or replace files with the same MIME type, and copy URLs. An uploaded file becomes publicly reachable from its URL only while publicly published content references it. Clear all draft and live references before deleting it.
+- **Contact inbox** shows stored messages. You can mark messages read or unread, archive, delete, export the current view as CSV, or open your email app to reply. The website does not send an email after a form submission.
+- **Activity history** shows the most recent audited changes.
+
+## Backup and restore
+
+1. Export structured JSON from **Backup and restore**. Keep it encrypted at rest since it can contain drafts and private profile fields.
+2. To restore in the same environment, upload the JSON and choose **Validate and preview**. Review the counts for added, replaced, and removed entries. Confirm to apply the whole content backup in one transaction. On an invalid file/category reference, the restore rolls back.
+3. Content JSON does not contain storage bytes, database owner records, messages or résumé history. For disaster recovery, archive the PostgreSQL data and separately download the objects in the private `portfolio-private` bucket through the Supabase dashboard or authenticated Storage tooling. Keep object keys and MIME types with the backup. For a new Supabase project, recreate the owner, apply migrations, restore database records and upload the archived files to their original object keys before applying a content-only restore. Verify the active résumé and published media URLs after restoring. Do not assume PostgreSQL backups contain Storage object bytes.

@@ -1,0 +1,1479 @@
+[
+  {
+    "id": "20000000-0000-4000-8000-000000000001",
+    "kind": "profile",
+    "draft": {
+      "name": "Mohammed Vijahath",
+      "headline": "Software Development Engineer · Backend Developer",
+      "intro": "I build backend systems that are reliable in production, from payment dispute workflows and audit logging to invoicing and workload analytics.",
+      "about": "I’m a Bengaluru-based software engineer and an AI & ML graduate from UVCE. At STAN and Meeraq, I worked across API design, database performance, and production workflows. I enjoy tracing problems through the whole system and turning the findings into simpler, more dependable software.",
+      "location": "Bengaluru, India",
+      "email": "mohammedvijahath@gmail.com",
+      "availability": "Available immediately",
+      "open": true,
+      "objective": "I’m looking for software engineering and backend roles where I can build and operate reliable services."
+    },
+    "published": {
+      "name": "Mohammed Vijahath",
+      "headline": "Software Development Engineer · Backend Developer",
+      "intro": "I build backend systems that are reliable in production, from payment dispute workflows and audit logging to invoicing and workload analytics.",
+      "about": "I’m a Bengaluru-based software engineer and an AI & ML graduate from UVCE. At STAN and Meeraq, I worked across API design, database performance, and production workflows. I enjoy tracing problems through the whole system and turning the findings into simpler, more dependable software.",
+      "location": "Bengaluru, India",
+      "email": "mohammedvijahath@gmail.com",
+      "availability": "Available immediately",
+      "open": true,
+      "objective": "I’m looking for software engineering and backend roles where I can build and operate reliable services."
+    },
+    "draft_position": 0,
+    "published_position": 0
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000002",
+    "kind": "appearance",
+    "draft": {
+      "name": "Mohammed Vijahath",
+      "accent": "#bbef80",
+      "theme": "dark",
+      "background": "grid",
+      "footer": "Software engineer based in Bengaluru, India.",
+      "resumeEnabled": true,
+      "contactEnabled": true,
+      "blogEnabled": false,
+      "githubEnabled": true,
+      "githubUser": "vizahat36",
+      "maintenance": false
+    },
+    "published": {
+      "name": "Mohammed Vijahath",
+      "accent": "#bbef80",
+      "theme": "dark",
+      "background": "grid",
+      "footer": "Software engineer based in Bengaluru, India.",
+      "resumeEnabled": true,
+      "contactEnabled": true,
+      "blogEnabled": false,
+      "githubEnabled": true,
+      "githubUser": "vizahat36",
+      "maintenance": false
+    },
+    "draft_position": 10,
+    "published_position": 10
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000003",
+    "kind": "seo",
+    "draft": {
+      "name": "Mohammed Vijahath | Backend Software Engineer",
+      "seoDescription": "Mohammed Vijahath is a Bengaluru-based software engineer with backend development experience at STAN and Meeraq. Explore projects, experience, and open-source work.",
+      "indexing": true
+    },
+    "published": {
+      "name": "Mohammed Vijahath | Backend Software Engineer",
+      "seoDescription": "Mohammed Vijahath is a Bengaluru-based software engineer with backend development experience at STAN and Meeraq. Explore projects, experience, and open-source work.",
+      "indexing": true
+    },
+    "draft_position": 20,
+    "published_position": 20
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000004",
+    "kind": "sections",
+    "draft": {
+      "name": "Selected projects",
+      "section": "projects",
+      "nav": "Projects",
+      "description": "Case studies in backend APIs, workflow automation, and applied AI."
+    },
+    "published": {
+      "name": "Selected projects",
+      "section": "projects",
+      "nav": "Projects",
+      "description": "Case studies in backend APIs, workflow automation, and applied AI."
+    },
+    "draft_position": 30,
+    "published_position": 30
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000005",
+    "kind": "sections",
+    "draft": {
+      "name": "Professional experience",
+      "section": "experience",
+      "nav": "Experience",
+      "description": "Go and Django engineering across payments, invoicing, analytics, and operational tooling."
+    },
+    "published": {
+      "name": "Professional experience",
+      "section": "experience",
+      "nav": "Experience",
+      "description": "Go and Django engineering across payments, invoicing, analytics, and operational tooling."
+    },
+    "draft_position": 40,
+    "published_position": 40
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000006",
+    "kind": "sections",
+    "draft": {
+      "name": "About me",
+      "section": "about",
+      "nav": "About",
+      "description": ""
+    },
+    "published": {
+      "name": "About me",
+      "section": "about",
+      "nav": "About",
+      "description": ""
+    },
+    "draft_position": 50,
+    "published_position": 50
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000007",
+    "kind": "sections",
+    "draft": {
+      "name": "Technical toolkit",
+      "section": "skills",
+      "nav": "Skills",
+      "description": ""
+    },
+    "published": {
+      "name": "Technical toolkit",
+      "section": "skills",
+      "nav": "Skills",
+      "description": ""
+    },
+    "draft_position": 60,
+    "published_position": 60
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000008",
+    "kind": "sections",
+    "draft": {
+      "name": "Open source",
+      "section": "contributions",
+      "nav": "Open source",
+      "description": "Selected contributions to Java and Spring Boot repositories."
+    },
+    "published": {
+      "name": "Open source",
+      "section": "contributions",
+      "nav": "Open source",
+      "description": "Selected contributions to Java and Spring Boot repositories."
+    },
+    "draft_position": 70,
+    "published_position": 70
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000009",
+    "kind": "sections",
+    "draft": {
+      "name": "GitHub activity",
+      "section": "github",
+      "nav": "GitHub",
+      "description": "Public repositories and recent activity."
+    },
+    "published": {
+      "name": "GitHub activity",
+      "section": "github",
+      "nav": "GitHub",
+      "description": "Public repositories and recent activity."
+    },
+    "draft_position": 80,
+    "published_position": 80
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000010",
+    "kind": "sections",
+    "draft": {
+      "name": "Education & achievements",
+      "section": "education",
+      "nav": "Education",
+      "description": ""
+    },
+    "published": {
+      "name": "Education & achievements",
+      "section": "education",
+      "nav": "Education",
+      "description": ""
+    },
+    "draft_position": 90,
+    "published_position": 90
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000011",
+    "kind": "sections",
+    "draft": {
+      "name": "Technical articles",
+      "section": "blog",
+      "nav": "Articles",
+      "description": ""
+    },
+    "published": null,
+    "draft_position": 100,
+    "published_position": null
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000012",
+    "kind": "sections",
+    "draft": {
+      "name": "Let’s get in touch",
+      "section": "contact",
+      "nav": "Contact",
+      "description": "Open to backend and software engineering roles."
+    },
+    "published": {
+      "name": "Let’s get in touch",
+      "section": "contact",
+      "nav": "Contact",
+      "description": "Open to backend and software engineering roles."
+    },
+    "draft_position": 110,
+    "published_position": 110
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000013",
+    "kind": "socials",
+    "draft": {
+      "name": "GitHub",
+      "website": "https://github.com/vizahat36",
+      "icon": "github"
+    },
+    "published": {
+      "name": "GitHub",
+      "website": "https://github.com/vizahat36",
+      "icon": "github"
+    },
+    "draft_position": 120,
+    "published_position": 120
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000014",
+    "kind": "socials",
+    "draft": {
+      "name": "LinkedIn",
+      "website": "https://www.linkedin.com/in/mohammed-vijahath/",
+      "icon": "linkedin"
+    },
+    "published": {
+      "name": "LinkedIn",
+      "website": "https://www.linkedin.com/in/mohammed-vijahath/",
+      "icon": "linkedin"
+    },
+    "draft_position": 130,
+    "published_position": 130
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000015",
+    "kind": "socials",
+    "draft": {
+      "name": "LeetCode",
+      "website": "https://leetcode.com/u/MOHAMMED_VIJAHATH/",
+      "icon": "code"
+    },
+    "published": {
+      "name": "LeetCode",
+      "website": "https://leetcode.com/u/MOHAMMED_VIJAHATH/",
+      "icon": "code"
+    },
+    "draft_position": 140,
+    "published_position": 140
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000016",
+    "kind": "experience",
+    "draft": {
+      "name": "Meeraq · InMuto Consulting",
+      "title": "Software Development Engineer Intern",
+      "employment": "Internship",
+      "location": "Bengaluru, India",
+      "start": "2026-09",
+      "end": "2026-11",
+      "description": "Built Django and MySQL workflows for finance, project operations, and coaching teams.",
+      "bullets": [
+        "Built proforma invoicing APIs for the full invoice lifecycle, with automatic numbering, multi-currency support, tax calculations, and PDF generation.",
+        "Built four REST APIs for the PMO Bandwidth Tracker across seven project categories and restricted project reports to assigned users.",
+        "Automated coach and facilitator consent reminders and resends. Used row-level locks and atomic transactions to keep updates consistent, with email audit logs for traceability.",
+        "Normalized 1,236 values through a migration and reusable validation. Reduced API overhead by removing N+1 queries and simplifying serialization.",
+        "Supported the Frappe HRMS rollout across data migration, recruitment, onboarding, and payroll configuration."
+      ],
+      "stack": [
+        "Python",
+        "Django REST Framework",
+        "MySQL",
+        "React.js",
+        "Frappe HRMS"
+      ]
+    },
+    "published": {
+      "name": "Meeraq · InMuto Consulting",
+      "title": "Software Development Engineer Intern",
+      "employment": "Internship",
+      "location": "Bengaluru, India",
+      "start": "2026-09",
+      "end": "2026-11",
+      "description": "Built Django and MySQL workflows for finance, project operations, and coaching teams.",
+      "bullets": [
+        "Built proforma invoicing APIs for the full invoice lifecycle, with automatic numbering, multi-currency support, tax calculations, and PDF generation.",
+        "Built four REST APIs for the PMO Bandwidth Tracker across seven project categories and restricted project reports to assigned users.",
+        "Automated coach and facilitator consent reminders and resends. Used row-level locks and atomic transactions to keep updates consistent, with email audit logs for traceability.",
+        "Normalized 1,236 values through a migration and reusable validation. Reduced API overhead by removing N+1 queries and simplifying serialization.",
+        "Supported the Frappe HRMS rollout across data migration, recruitment, onboarding, and payroll configuration."
+      ],
+      "stack": [
+        "Python",
+        "Django REST Framework",
+        "MySQL",
+        "React.js",
+        "Frappe HRMS"
+      ]
+    },
+    "draft_position": 150,
+    "published_position": 150
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000017",
+    "kind": "experience",
+    "draft": {
+      "name": "STAN · Stanverse Technologies",
+      "title": "Software Development Engineer Intern",
+      "employment": "Internship",
+      "location": "Bengaluru, India",
+      "start": "2026-04",
+      "end": "2026-07",
+      "description": "Worked on Go services for payments and inventory, and built audit tooling for production investigations.",
+      "bullets": [
+        "Built payment dispute workflows across Checkout.com, Razorpay, and Easebuzz, handling gateway webhooks and automated dispute processing.",
+        "Built and optimized 10+ REST APIs, tuned MySQL queries, and connected Go endpoints to React admin tools.",
+        "Added SQL query timing to help diagnose slow database calls.",
+        "Centralized audit logs for admin actions and outbound HTTP calls, making it easier to trace operational changes and gateway requests."
+      ],
+      "stack": [
+        "Go",
+        "MySQL",
+        "Redis",
+        "Firebase",
+        "React.js"
+      ]
+    },
+    "published": {
+      "name": "STAN · Stanverse Technologies",
+      "title": "Software Development Engineer Intern",
+      "employment": "Internship",
+      "location": "Bengaluru, India",
+      "start": "2026-04",
+      "end": "2026-07",
+      "description": "Worked on Go services for payments and inventory, and built audit tooling for production investigations.",
+      "bullets": [
+        "Built payment dispute workflows across Checkout.com, Razorpay, and Easebuzz, handling gateway webhooks and automated dispute processing.",
+        "Built and optimized 10+ REST APIs, tuned MySQL queries, and connected Go endpoints to React admin tools.",
+        "Added SQL query timing to help diagnose slow database calls.",
+        "Centralized audit logs for admin actions and outbound HTTP calls, making it easier to trace operational changes and gateway requests."
+      ],
+      "stack": [
+        "Go",
+        "MySQL",
+        "Redis",
+        "Firebase",
+        "React.js"
+      ]
+    },
+    "draft_position": 160,
+    "published_position": 160
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000018",
+    "kind": "projects",
+    "draft": {
+      "name": "FocusLearn",
+      "slug": "focuslearn",
+      "category": "Full-stack platform",
+      "intro": "Turn YouTube playlists into learning journeys with chapter tracking, notes, and progress dashboards.",
+      "description": "FocusLearn helps learners organize tutorials, notes, and completion in one place. Its Spring Boot API supports account management, playlist import, journey sharing, and progress tracking. React provides the learning interface and MySQL persists journey and progress data.",
+      "problem": "Give learners one place to organize and navigate structured learning workflows.",
+      "features": [
+        "Import a YouTube playlist into a structured learning journey",
+        "Take and download notes beside each video",
+        "Track chapter completion and overall progress",
+        "Explore and fork public learning journeys"
+      ],
+      "architecture": "React client → Spring Boot REST API → MySQL. Spring Security handles authentication and the import workflow processes YouTube playlist data.",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "React.js",
+        "MySQL"
+      ],
+      "repo": "https://github.com/vizahat36/FocusLearn",
+      "demo": "https://focuslearn-frontend.onrender.com/",
+      "status": "Built",
+      "featured": true
+    },
+    "published": {
+      "name": "FocusLearn",
+      "slug": "focuslearn",
+      "category": "Full-stack platform",
+      "intro": "Turn YouTube playlists into learning journeys with chapter tracking, notes, and progress dashboards.",
+      "description": "FocusLearn helps learners organize tutorials, notes, and completion in one place. Its Spring Boot API supports account management, playlist import, journey sharing, and progress tracking. React provides the learning interface and MySQL persists journey and progress data.",
+      "problem": "Give learners one place to organize and navigate structured learning workflows.",
+      "features": [
+        "Import a YouTube playlist into a structured learning journey",
+        "Take and download notes beside each video",
+        "Track chapter completion and overall progress",
+        "Explore and fork public learning journeys"
+      ],
+      "architecture": "React client → Spring Boot REST API → MySQL. Spring Security handles authentication and the import workflow processes YouTube playlist data.",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "React.js",
+        "MySQL"
+      ],
+      "repo": "https://github.com/vizahat36/FocusLearn",
+      "demo": "https://focuslearn-frontend.onrender.com/",
+      "status": "Built",
+      "featured": true
+    },
+    "draft_position": 170,
+    "published_position": 170
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000019",
+    "kind": "projects",
+    "draft": {
+      "name": "Chat Room",
+      "slug": "chat-room",
+      "category": "Real-time application",
+      "intro": "A browser-based messaging app with WebSocket transport and Spring Boot authentication.",
+      "description": "Chat Room exchanges messages over WebSockets and uses Spring Boot for authentication. It handles user sessions without persisting chat history in the database.",
+      "problem": "Enable low-latency browser messaging with authenticated user sessions.",
+      "features": [
+        "WebSocket messaging",
+        "Spring Boot authentication",
+        "Responsive Bootstrap UI",
+        "Docker deployment"
+      ],
+      "architecture": "Browser + Bootstrap → Spring Boot WebSocket service",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "WebSockets",
+        "Docker"
+      ],
+      "repo": "https://github.com/vizahat36/Chat_Room",
+      "status": "Built",
+      "featured": true
+    },
+    "published": {
+      "name": "Chat Room",
+      "slug": "chat-room",
+      "category": "Real-time application",
+      "intro": "A browser-based messaging app with WebSocket transport and Spring Boot authentication.",
+      "description": "Chat Room exchanges messages over WebSockets and uses Spring Boot for authentication. It handles user sessions without persisting chat history in the database.",
+      "problem": "Enable low-latency browser messaging with authenticated user sessions.",
+      "features": [
+        "WebSocket messaging",
+        "Spring Boot authentication",
+        "Responsive Bootstrap UI",
+        "Docker deployment"
+      ],
+      "architecture": "Browser + Bootstrap → Spring Boot WebSocket service",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "WebSockets",
+        "Docker"
+      ],
+      "repo": "https://github.com/vizahat36/Chat_Room",
+      "status": "Built",
+      "featured": true
+    },
+    "draft_position": 180,
+    "published_position": 180
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000020",
+    "kind": "projects",
+    "draft": {
+      "name": "Ragna",
+      "slug": "ragna",
+      "category": "Applied AI",
+      "intro": "Ask natural-language questions about uploaded documents, with retrieval and answer generation in one workflow.",
+      "description": "Ragna retrieves relevant document sections through ChromaDB and sends the selected context to Gemma via OpenRouter. Streamlit provides the query interface.",
+      "problem": "Find specific information in documents through natural-language questions.",
+      "features": [
+        "Document upload and chunking",
+        "Semantic retrieval with ChromaDB",
+        "Gemma answer generation"
+      ],
+      "architecture": "Streamlit → FastAPI → ChromaDB retrieval → Gemma via OpenRouter",
+      "stack": [
+        "Python",
+        "ChromaDB",
+        "Streamlit",
+        "FastAPI"
+      ],
+      "repo": "https://github.com/vizahat36/Ragna",
+      "status": "Built",
+      "featured": true
+    },
+    "published": {
+      "name": "Ragna",
+      "slug": "ragna",
+      "category": "Applied AI",
+      "intro": "Ask natural-language questions about uploaded documents, with retrieval and answer generation in one workflow.",
+      "description": "Ragna retrieves relevant document sections through ChromaDB and sends the selected context to Gemma via OpenRouter. Streamlit provides the query interface.",
+      "problem": "Find specific information in documents through natural-language questions.",
+      "features": [
+        "Document upload and chunking",
+        "Semantic retrieval with ChromaDB",
+        "Gemma answer generation"
+      ],
+      "architecture": "Streamlit → FastAPI → ChromaDB retrieval → Gemma via OpenRouter",
+      "stack": [
+        "Python",
+        "ChromaDB",
+        "Streamlit",
+        "FastAPI"
+      ],
+      "repo": "https://github.com/vizahat36/Ragna",
+      "status": "Built",
+      "featured": true
+    },
+    "draft_position": 190,
+    "published_position": 190
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000021",
+    "kind": "categories",
+    "draft": {
+      "name": "Languages",
+      "icon": "code"
+    },
+    "published": {
+      "name": "Languages",
+      "icon": "code"
+    },
+    "draft_position": 200,
+    "published_position": 200
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000022",
+    "kind": "skills",
+    "draft": {
+      "name": "Go",
+      "skillCategory": "20000000-0000-4000-8000-000000000021",
+      "icon": "code"
+    },
+    "published": {
+      "name": "Go",
+      "skillCategory": "20000000-0000-4000-8000-000000000021",
+      "icon": "code"
+    },
+    "draft_position": 210,
+    "published_position": 210
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000023",
+    "kind": "skills",
+    "draft": {
+      "name": "Java",
+      "skillCategory": "20000000-0000-4000-8000-000000000021",
+      "icon": "code"
+    },
+    "published": {
+      "name": "Java",
+      "skillCategory": "20000000-0000-4000-8000-000000000021",
+      "icon": "code"
+    },
+    "draft_position": 220,
+    "published_position": 220
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000024",
+    "kind": "skills",
+    "draft": {
+      "name": "Python",
+      "skillCategory": "20000000-0000-4000-8000-000000000021",
+      "icon": "code"
+    },
+    "published": {
+      "name": "Python",
+      "skillCategory": "20000000-0000-4000-8000-000000000021",
+      "icon": "code"
+    },
+    "draft_position": 230,
+    "published_position": 230
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000025",
+    "kind": "skills",
+    "draft": {
+      "name": "SQL",
+      "skillCategory": "20000000-0000-4000-8000-000000000021",
+      "icon": "code"
+    },
+    "published": {
+      "name": "SQL",
+      "skillCategory": "20000000-0000-4000-8000-000000000021",
+      "icon": "code"
+    },
+    "draft_position": 240,
+    "published_position": 240
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000026",
+    "kind": "categories",
+    "draft": {
+      "name": "Backend",
+      "icon": "server"
+    },
+    "published": {
+      "name": "Backend",
+      "icon": "server"
+    },
+    "draft_position": 250,
+    "published_position": 250
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000027",
+    "kind": "skills",
+    "draft": {
+      "name": "Django",
+      "skillCategory": "20000000-0000-4000-8000-000000000026",
+      "icon": "server"
+    },
+    "published": {
+      "name": "Django",
+      "skillCategory": "20000000-0000-4000-8000-000000000026",
+      "icon": "server"
+    },
+    "draft_position": 260,
+    "published_position": 260
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000028",
+    "kind": "skills",
+    "draft": {
+      "name": "Django REST Framework",
+      "skillCategory": "20000000-0000-4000-8000-000000000026",
+      "icon": "server"
+    },
+    "published": {
+      "name": "Django REST Framework",
+      "skillCategory": "20000000-0000-4000-8000-000000000026",
+      "icon": "server"
+    },
+    "draft_position": 270,
+    "published_position": 270
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000029",
+    "kind": "skills",
+    "draft": {
+      "name": "Spring Boot",
+      "skillCategory": "20000000-0000-4000-8000-000000000026",
+      "icon": "server"
+    },
+    "published": {
+      "name": "Spring Boot",
+      "skillCategory": "20000000-0000-4000-8000-000000000026",
+      "icon": "server"
+    },
+    "draft_position": 280,
+    "published_position": 280
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000030",
+    "kind": "skills",
+    "draft": {
+      "name": "REST APIs",
+      "skillCategory": "20000000-0000-4000-8000-000000000026",
+      "icon": "server"
+    },
+    "published": {
+      "name": "REST APIs",
+      "skillCategory": "20000000-0000-4000-8000-000000000026",
+      "icon": "server"
+    },
+    "draft_position": 290,
+    "published_position": 290
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000031",
+    "kind": "categories",
+    "draft": {
+      "name": "Frontend",
+      "icon": "layers"
+    },
+    "published": {
+      "name": "Frontend",
+      "icon": "layers"
+    },
+    "draft_position": 300,
+    "published_position": 300
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000032",
+    "kind": "skills",
+    "draft": {
+      "name": "React.js",
+      "skillCategory": "20000000-0000-4000-8000-000000000031",
+      "icon": "layers"
+    },
+    "published": {
+      "name": "React.js",
+      "skillCategory": "20000000-0000-4000-8000-000000000031",
+      "icon": "layers"
+    },
+    "draft_position": 310,
+    "published_position": 310
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000033",
+    "kind": "skills",
+    "draft": {
+      "name": "HTML",
+      "skillCategory": "20000000-0000-4000-8000-000000000031",
+      "icon": "layers"
+    },
+    "published": {
+      "name": "HTML",
+      "skillCategory": "20000000-0000-4000-8000-000000000031",
+      "icon": "layers"
+    },
+    "draft_position": 320,
+    "published_position": 320
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000034",
+    "kind": "skills",
+    "draft": {
+      "name": "CSS",
+      "skillCategory": "20000000-0000-4000-8000-000000000031",
+      "icon": "layers"
+    },
+    "published": {
+      "name": "CSS",
+      "skillCategory": "20000000-0000-4000-8000-000000000031",
+      "icon": "layers"
+    },
+    "draft_position": 330,
+    "published_position": 330
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000035",
+    "kind": "categories",
+    "draft": {
+      "name": "Data",
+      "icon": "database"
+    },
+    "published": {
+      "name": "Data",
+      "icon": "database"
+    },
+    "draft_position": 340,
+    "published_position": 340
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000036",
+    "kind": "skills",
+    "draft": {
+      "name": "MySQL",
+      "skillCategory": "20000000-0000-4000-8000-000000000035",
+      "icon": "database"
+    },
+    "published": {
+      "name": "MySQL",
+      "skillCategory": "20000000-0000-4000-8000-000000000035",
+      "icon": "database"
+    },
+    "draft_position": 350,
+    "published_position": 350
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000037",
+    "kind": "skills",
+    "draft": {
+      "name": "MongoDB",
+      "skillCategory": "20000000-0000-4000-8000-000000000035",
+      "icon": "database"
+    },
+    "published": {
+      "name": "MongoDB",
+      "skillCategory": "20000000-0000-4000-8000-000000000035",
+      "icon": "database"
+    },
+    "draft_position": 360,
+    "published_position": 360
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000038",
+    "kind": "skills",
+    "draft": {
+      "name": "Redis",
+      "skillCategory": "20000000-0000-4000-8000-000000000035",
+      "icon": "database"
+    },
+    "published": {
+      "name": "Redis",
+      "skillCategory": "20000000-0000-4000-8000-000000000035",
+      "icon": "database"
+    },
+    "draft_position": 370,
+    "published_position": 370
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000039",
+    "kind": "categories",
+    "draft": {
+      "name": "Tools",
+      "icon": "terminal"
+    },
+    "published": {
+      "name": "Tools",
+      "icon": "terminal"
+    },
+    "draft_position": 380,
+    "published_position": 380
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000040",
+    "kind": "skills",
+    "draft": {
+      "name": "Git",
+      "skillCategory": "20000000-0000-4000-8000-000000000039",
+      "icon": "terminal"
+    },
+    "published": {
+      "name": "Git",
+      "skillCategory": "20000000-0000-4000-8000-000000000039",
+      "icon": "terminal"
+    },
+    "draft_position": 390,
+    "published_position": 390
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000041",
+    "kind": "skills",
+    "draft": {
+      "name": "GitHub",
+      "skillCategory": "20000000-0000-4000-8000-000000000039",
+      "icon": "terminal"
+    },
+    "published": {
+      "name": "GitHub",
+      "skillCategory": "20000000-0000-4000-8000-000000000039",
+      "icon": "terminal"
+    },
+    "draft_position": 400,
+    "published_position": 400
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000042",
+    "kind": "skills",
+    "draft": {
+      "name": "Docker",
+      "skillCategory": "20000000-0000-4000-8000-000000000039",
+      "icon": "terminal"
+    },
+    "published": {
+      "name": "Docker",
+      "skillCategory": "20000000-0000-4000-8000-000000000039",
+      "icon": "terminal"
+    },
+    "draft_position": 410,
+    "published_position": 410
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000043",
+    "kind": "skills",
+    "draft": {
+      "name": "Postman",
+      "skillCategory": "20000000-0000-4000-8000-000000000039",
+      "icon": "terminal"
+    },
+    "published": {
+      "name": "Postman",
+      "skillCategory": "20000000-0000-4000-8000-000000000039",
+      "icon": "terminal"
+    },
+    "draft_position": 420,
+    "published_position": 420
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000044",
+    "kind": "skills",
+    "draft": {
+      "name": "Firebase",
+      "skillCategory": "20000000-0000-4000-8000-000000000039",
+      "icon": "terminal"
+    },
+    "published": {
+      "name": "Firebase",
+      "skillCategory": "20000000-0000-4000-8000-000000000039",
+      "icon": "terminal"
+    },
+    "draft_position": 430,
+    "published_position": 430
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000045",
+    "kind": "skills",
+    "draft": {
+      "name": "n8n",
+      "skillCategory": "20000000-0000-4000-8000-000000000039",
+      "icon": "terminal"
+    },
+    "published": {
+      "name": "n8n",
+      "skillCategory": "20000000-0000-4000-8000-000000000039",
+      "icon": "terminal"
+    },
+    "draft_position": 440,
+    "published_position": 440
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000046",
+    "kind": "categories",
+    "draft": {
+      "name": "Foundations",
+      "icon": "graduation"
+    },
+    "published": {
+      "name": "Foundations",
+      "icon": "graduation"
+    },
+    "draft_position": 450,
+    "published_position": 450
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000047",
+    "kind": "skills",
+    "draft": {
+      "name": "Data Structures & Algorithms",
+      "skillCategory": "20000000-0000-4000-8000-000000000046",
+      "icon": "graduation"
+    },
+    "published": {
+      "name": "Data Structures & Algorithms",
+      "skillCategory": "20000000-0000-4000-8000-000000000046",
+      "icon": "graduation"
+    },
+    "draft_position": 460,
+    "published_position": 460
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000048",
+    "kind": "skills",
+    "draft": {
+      "name": "DBMS",
+      "skillCategory": "20000000-0000-4000-8000-000000000046",
+      "icon": "graduation"
+    },
+    "published": {
+      "name": "DBMS",
+      "skillCategory": "20000000-0000-4000-8000-000000000046",
+      "icon": "graduation"
+    },
+    "draft_position": 470,
+    "published_position": 470
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000049",
+    "kind": "skills",
+    "draft": {
+      "name": "Operating Systems",
+      "skillCategory": "20000000-0000-4000-8000-000000000046",
+      "icon": "graduation"
+    },
+    "published": {
+      "name": "Operating Systems",
+      "skillCategory": "20000000-0000-4000-8000-000000000046",
+      "icon": "graduation"
+    },
+    "draft_position": 480,
+    "published_position": 480
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000050",
+    "kind": "skills",
+    "draft": {
+      "name": "Computer Networks",
+      "skillCategory": "20000000-0000-4000-8000-000000000046",
+      "icon": "graduation"
+    },
+    "published": {
+      "name": "Computer Networks",
+      "skillCategory": "20000000-0000-4000-8000-000000000046",
+      "icon": "graduation"
+    },
+    "draft_position": 490,
+    "published_position": 490
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000051",
+    "kind": "skills",
+    "draft": {
+      "name": "Artificial Intelligence",
+      "skillCategory": "20000000-0000-4000-8000-000000000046",
+      "icon": "graduation"
+    },
+    "published": {
+      "name": "Artificial Intelligence",
+      "skillCategory": "20000000-0000-4000-8000-000000000046",
+      "icon": "graduation"
+    },
+    "draft_position": 500,
+    "published_position": 500
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000052",
+    "kind": "education",
+    "draft": {
+      "name": "University Visvesvaraya College of Engineering",
+      "title": "B.Tech",
+      "specialization": "Artificial Intelligence and Machine Learning",
+      "start": "2023",
+      "end": "2026",
+      "description": "Bengaluru, India"
+    },
+    "published": {
+      "name": "University Visvesvaraya College of Engineering",
+      "title": "B.Tech",
+      "specialization": "Artificial Intelligence and Machine Learning",
+      "start": "2023",
+      "end": "2026",
+      "description": "Bengaluru, India"
+    },
+    "draft_position": 510,
+    "published_position": 510
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000053",
+    "kind": "education",
+    "draft": {
+      "name": "Government Polytechnic, Ballari",
+      "title": "Diploma",
+      "specialization": "Computer Science and Engineering",
+      "start": "2020",
+      "end": "2023",
+      "score": "9.17 CGPA"
+    },
+    "published": {
+      "name": "Government Polytechnic, Ballari",
+      "title": "Diploma",
+      "specialization": "Computer Science and Engineering",
+      "start": "2020",
+      "end": "2023",
+      "score": "9.17 CGPA"
+    },
+    "draft_position": 520,
+    "published_position": 520
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000054",
+    "kind": "achievements",
+    "draft": {
+      "name": "3rd place · GDSC Bit-n-Build Hackathon",
+      "description": "Karnataka",
+      "issuer": "Google Developer Student Clubs"
+    },
+    "published": {
+      "name": "3rd place · GDSC Bit-n-Build Hackathon",
+      "description": "Karnataka",
+      "issuer": "Google Developer Student Clubs"
+    },
+    "draft_position": 530,
+    "published_position": 530
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000055",
+    "kind": "achievements",
+    "draft": {
+      "name": "500+ problems solved",
+      "issuer": "LeetCode",
+      "credential": "https://leetcode.com/u/MOHAMMED_VIJAHATH/"
+    },
+    "published": {
+      "name": "500+ problems solved",
+      "issuer": "LeetCode",
+      "credential": "https://leetcode.com/u/MOHAMMED_VIJAHATH/"
+    },
+    "draft_position": 540,
+    "published_position": 540
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000056",
+    "kind": "contributions",
+    "draft": {
+      "name": "TheAlgorithms/Java",
+      "repo": "https://github.com/TheAlgorithms/Java",
+      "pull": "https://github.com/TheAlgorithms/Java/pull/7231",
+      "number": "7231",
+      "description": "Fixed MyAtoi handling of non-ASCII Unicode digits.",
+      "status": "Merged",
+      "date": "2026-01-22",
+      "stack": [
+        "Java"
+      ],
+      "featured": true
+    },
+    "published": {
+      "name": "TheAlgorithms/Java",
+      "repo": "https://github.com/TheAlgorithms/Java",
+      "pull": "https://github.com/TheAlgorithms/Java/pull/7231",
+      "number": "7231",
+      "description": "Fixed MyAtoi handling of non-ASCII Unicode digits.",
+      "status": "Merged",
+      "date": "2026-01-22",
+      "stack": [
+        "Java"
+      ],
+      "featured": true
+    },
+    "draft_position": 550,
+    "published_position": 550
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000057",
+    "kind": "contributions",
+    "draft": {
+      "name": "TheAlgorithms/Java",
+      "repo": "https://github.com/TheAlgorithms/Java",
+      "pull": "https://github.com/TheAlgorithms/Java/pull/7235",
+      "number": "7235",
+      "description": "Added a recursive Tower of Hanoi implementation.",
+      "status": "Merged",
+      "date": "2026-01-22",
+      "stack": [
+        "Java"
+      ],
+      "featured": true
+    },
+    "published": {
+      "name": "TheAlgorithms/Java",
+      "repo": "https://github.com/TheAlgorithms/Java",
+      "pull": "https://github.com/TheAlgorithms/Java/pull/7235",
+      "number": "7235",
+      "description": "Added a recursive Tower of Hanoi implementation.",
+      "status": "Merged",
+      "date": "2026-01-22",
+      "stack": [
+        "Java"
+      ],
+      "featured": true
+    },
+    "draft_position": 560,
+    "published_position": 560
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000058",
+    "kind": "contributions",
+    "draft": {
+      "name": "Vault-Web",
+      "repo": "https://github.com/Vault-Web/vault-web",
+      "pull": "https://github.com/Vault-Web/vault-web/pull/175",
+      "number": "175",
+      "description": "Added JUnit 5 and Mockito tests for UserService and AuthService.",
+      "status": "Merged",
+      "date": "2026-01-20",
+      "stack": [
+        "Java"
+      ],
+      "featured": true
+    },
+    "published": {
+      "name": "Vault-Web",
+      "repo": "https://github.com/Vault-Web/vault-web",
+      "pull": "https://github.com/Vault-Web/vault-web/pull/175",
+      "number": "175",
+      "description": "Added JUnit 5 and Mockito tests for UserService and AuthService.",
+      "status": "Merged",
+      "date": "2026-01-20",
+      "stack": [
+        "Java"
+      ],
+      "featured": true
+    },
+    "draft_position": 570,
+    "published_position": 570
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000059",
+    "kind": "contributions",
+    "draft": {
+      "name": "Vault-Web",
+      "repo": "https://github.com/Vault-Web/vault-web",
+      "pull": "https://github.com/Vault-Web/vault-web/pull/177",
+      "number": "177",
+      "description": "Added unit tests for chat and private chat services.",
+      "status": "Merged",
+      "date": "2026-01-21",
+      "stack": [
+        "Java"
+      ],
+      "featured": true
+    },
+    "published": {
+      "name": "Vault-Web",
+      "repo": "https://github.com/Vault-Web/vault-web",
+      "pull": "https://github.com/Vault-Web/vault-web/pull/177",
+      "number": "177",
+      "description": "Added unit tests for chat and private chat services.",
+      "status": "Merged",
+      "date": "2026-01-21",
+      "stack": [
+        "Java"
+      ],
+      "featured": true
+    },
+    "draft_position": 580,
+    "published_position": 580
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000060",
+    "kind": "contributions",
+    "draft": {
+      "name": "Vault-Web",
+      "repo": "https://github.com/Vault-Web/vault-web",
+      "pull": "https://github.com/Vault-Web/vault-web/pull/178",
+      "number": "178",
+      "description": "Added unit tests for group management services.",
+      "status": "Merged",
+      "date": "2026-01-22",
+      "stack": [
+        "Java"
+      ],
+      "featured": true
+    },
+    "published": {
+      "name": "Vault-Web",
+      "repo": "https://github.com/Vault-Web/vault-web",
+      "pull": "https://github.com/Vault-Web/vault-web/pull/178",
+      "number": "178",
+      "description": "Added unit tests for group management services.",
+      "status": "Merged",
+      "date": "2026-01-22",
+      "stack": [
+        "Java"
+      ],
+      "featured": true
+    },
+    "draft_position": 590,
+    "published_position": 590
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000061",
+    "kind": "projects",
+    "draft": {
+      "name": "Employee Onboarding Tracker",
+      "slug": "employee-onboarding-tracker",
+      "category": "Workflow management",
+      "intro": "A Django and React onboarding app with scoped task access, interview scheduling, and private admin notes.",
+      "description": "The tracker gives admins one place to assign tasks, schedule interviews, and monitor employee progress. Attendees can update their own tasks and confirm their own interviews. Server-side permissions enforce role and record boundaries.",
+      "problem": "Track onboarding progress across employees while keeping individual tasks, interviews, and internal notes appropriately scoped.",
+      "features": [
+        "Token-based sign-in with separate admin and attendee permissions",
+        "Employee task and interview management",
+        "Owner-scoped attendee endpoints and private admin notes",
+        "Per-employee progress summaries by task status"
+      ],
+      "architecture": "React and Vite client → Django REST Framework APIs → MySQL. Separate Django modules handle accounts, employees, tasks, and interviews.",
+      "stack": [
+        "Python",
+        "Django REST Framework",
+        "React",
+        "MySQL"
+      ],
+      "repo": "https://github.com/vizahat36/Employee-Onboarding-Tracker",
+      "status": "Built",
+      "featured": true
+    },
+    "published": {
+      "name": "Employee Onboarding Tracker",
+      "slug": "employee-onboarding-tracker",
+      "category": "Workflow management",
+      "intro": "A Django and React onboarding app with scoped task access, interview scheduling, and private admin notes.",
+      "description": "The tracker gives admins one place to assign tasks, schedule interviews, and monitor employee progress. Attendees can update their own tasks and confirm their own interviews. Server-side permissions enforce role and record boundaries.",
+      "problem": "Track onboarding progress across employees while keeping individual tasks, interviews, and internal notes appropriately scoped.",
+      "features": [
+        "Token-based sign-in with separate admin and attendee permissions",
+        "Employee task and interview management",
+        "Owner-scoped attendee endpoints and private admin notes",
+        "Per-employee progress summaries by task status"
+      ],
+      "architecture": "React and Vite client → Django REST Framework APIs → MySQL. Separate Django modules handle accounts, employees, tasks, and interviews.",
+      "stack": [
+        "Python",
+        "Django REST Framework",
+        "React",
+        "MySQL"
+      ],
+      "repo": "https://github.com/vizahat36/Employee-Onboarding-Tracker",
+      "status": "Built",
+      "featured": true
+    },
+    "draft_position": 171,
+    "published_position": 171
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000062",
+    "kind": "projects",
+    "draft": {
+      "name": "AI Support Agent",
+      "slug": "ai-support-agent",
+      "category": "Applied AI · Take-home project",
+      "intro": "A Python support pipeline that classifies requests, retrieves past conversations, drafts replies, and decides when to escalate.",
+      "description": "The agent uses historical customer-support conversations for one brand. It retrieves evidence for response drafting and applies YAML-defined rules to decide whether a request should be handled or escalated. An evaluation harness checks intent, retrieval, escalation, and response quality against labeled examples.",
+      "problem": "Draft support replies grounded in prior evidence and flag cases that need a person to review them.",
+      "features": [
+        "Intent classification with k-nearest-neighbor and logistic regression baselines",
+        "Brand-specific retrieval backed by embeddings and FAISS",
+        "Configurable escalation rules and an offline evidence fallback",
+        "Labeled evaluation set and a pytest suite"
+      ],
+      "architecture": "Message → intent classifier → evidence retrieval → response draft → escalation decision. An independent evaluation harness checks the pipeline.",
+      "stack": [
+        "Python",
+        "FAISS",
+        "pytest",
+        "YAML"
+      ],
+      "repo": "https://github.com/vizahat36/hiver-ai-support-agent",
+      "status": "Built",
+      "featured": true
+    },
+    "published": {
+      "name": "AI Support Agent",
+      "slug": "ai-support-agent",
+      "category": "Applied AI · Take-home project",
+      "intro": "A Python support pipeline that classifies requests, retrieves past conversations, drafts replies, and decides when to escalate.",
+      "description": "The agent uses historical customer-support conversations for one brand. It retrieves evidence for response drafting and applies YAML-defined rules to decide whether a request should be handled or escalated. An evaluation harness checks intent, retrieval, escalation, and response quality against labeled examples.",
+      "problem": "Draft support replies grounded in prior evidence and flag cases that need a person to review them.",
+      "features": [
+        "Intent classification with k-nearest-neighbor and logistic regression baselines",
+        "Brand-specific retrieval backed by embeddings and FAISS",
+        "Configurable escalation rules and an offline evidence fallback",
+        "Labeled evaluation set and a pytest suite"
+      ],
+      "architecture": "Message → intent classifier → evidence retrieval → response draft → escalation decision. An independent evaluation harness checks the pipeline.",
+      "stack": [
+        "Python",
+        "FAISS",
+        "pytest",
+        "YAML"
+      ],
+      "repo": "https://github.com/vizahat36/hiver-ai-support-agent",
+      "status": "Built",
+      "featured": true
+    },
+    "draft_position": 172,
+    "published_position": 172
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000063",
+    "kind": "achievements",
+    "draft": {
+      "name": "SQL badge",
+      "issuer": "HackerRank"
+    },
+    "published": {
+      "name": "SQL badge",
+      "issuer": "HackerRank"
+    },
+    "draft_position": 545,
+    "published_position": 545
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000064",
+    "kind": "repositories",
+    "draft": {
+      "name": "FocusLearn",
+      "repo": "https://github.com/vizahat36/FocusLearn",
+      "description": "Turn YouTube playlists into learning journeys with chapter tracking, notes, and progress dashboards.",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "React.js",
+        "MySQL"
+      ],
+      "featured": true
+    },
+    "published": {
+      "name": "FocusLearn",
+      "repo": "https://github.com/vizahat36/FocusLearn",
+      "description": "Turn YouTube playlists into learning journeys with chapter tracking, notes, and progress dashboards.",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "React.js",
+        "MySQL"
+      ],
+      "featured": true
+    },
+    "draft_position": 170,
+    "published_position": 170
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000065",
+    "kind": "repositories",
+    "draft": {
+      "name": "Employee Onboarding Tracker",
+      "repo": "https://github.com/vizahat36/Employee-Onboarding-Tracker",
+      "description": "A Django and React onboarding app with scoped task access, interview scheduling, and private admin notes.",
+      "stack": [
+        "Python",
+        "Django REST Framework",
+        "React",
+        "MySQL"
+      ],
+      "featured": true
+    },
+    "published": {
+      "name": "Employee Onboarding Tracker",
+      "repo": "https://github.com/vizahat36/Employee-Onboarding-Tracker",
+      "description": "A Django and React onboarding app with scoped task access, interview scheduling, and private admin notes.",
+      "stack": [
+        "Python",
+        "Django REST Framework",
+        "React",
+        "MySQL"
+      ],
+      "featured": true
+    },
+    "draft_position": 171,
+    "published_position": 171
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000066",
+    "kind": "repositories",
+    "draft": {
+      "name": "AI Support Agent",
+      "repo": "https://github.com/vizahat36/hiver-ai-support-agent",
+      "description": "A Python support pipeline that classifies requests, retrieves past conversations, drafts replies, and decides when to escalate.",
+      "stack": [
+        "Python",
+        "FAISS",
+        "pytest",
+        "YAML"
+      ],
+      "featured": true
+    },
+    "published": {
+      "name": "AI Support Agent",
+      "repo": "https://github.com/vizahat36/hiver-ai-support-agent",
+      "description": "A Python support pipeline that classifies requests, retrieves past conversations, drafts replies, and decides when to escalate.",
+      "stack": [
+        "Python",
+        "FAISS",
+        "pytest",
+        "YAML"
+      ],
+      "featured": true
+    },
+    "draft_position": 172,
+    "published_position": 172
+  }
+]
